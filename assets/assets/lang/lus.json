@@ -154,5 +154,10 @@
   "switch_farm": "Farm Thlakna",
   "add_staff_account": "Thawktu Account Dah Belh",
   "assign_to_farm": "Farm-ah Dah",
-  "no_farm_assigned": "He account hi farm engmah pek a la ni lo. Admin hnenah farm-a dah turin dil rawh."
+  "no_farm_assigned": "He account hi farm engmah pek a la ni lo. Admin hnenah farm-a dah turin dil rawh.",
+  "custom_breed_label": "Crossbreed chi ziak rawh *",
+  "custom_breed_hint": "entirnan: Yorkshire x Hampshire",
+  "pen_type": "Vawk In Chi (Farrowing / Gestation)",
+  "pen_area_sqft": "Zau zawng (sq.ft)",
+  "pen_details_notes": "Vawk In Chanchin / Details"
 }
